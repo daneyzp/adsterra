@@ -6,7 +6,7 @@
     let script = document.createElement("script");
     script.async = true;
     script.setAttribute("data-cfasync", "false");
-    script.src = "//deteriorateensuedlaptop.com/" + adKey + "/invoke.js";
+    script.src = "//foreseehawancestor.com/" + adKey + "/invoke.js";
 
     // Append into bottomAdBlock
     document.getElementById("bottomAdBlock").appendChild(script);
